@@ -1,0 +1,16 @@
+[package]
+name = "mouse-control-center"
+version = "0.1.0"
+edition = "2024"
+description = "Battery, DPI and polling rate for mice supported by OpenRazer"
+license = "GPL-3.0-or-later"
+publish = false
+
+[dependencies]
+eframe = { version = "0.38.1", default-features = false, features = ["accesskit", "clipboard", "default_fonts", "glow", "wayland", "x11"] }
+# Solo per la barra del titolo sui compositor Wayland che non la disegnano (GNOME).
+winit = { version = "0.30.13", default-features = false, features = ["wayland-csd-adwaita"] }
+zbus = "6.11.1"
+
+[dev-dependencies]
+egui_kittest = "0.38.1"
