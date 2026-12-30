@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Mouse Control Center
+GenericName=Mouse settings
+GenericName[it]=Impostazioni del mouse
+Comment=Battery, DPI and polling rate for mice supported by OpenRazer
+Comment[it]=Batteria, DPI e polling rate dei mouse supportati da OpenRazer
+Exec=mouse-control-center
+Icon=mouse-control-center
+Terminal=false
+Categories=Settings;HardwareSettings;
+Keywords=mouse;dpi;polling;battery;batteria;openrazer;
+StartupWMClass=mouse-control-center

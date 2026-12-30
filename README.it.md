@@ -5,7 +5,7 @@
 App Linux leggera per i mouse supportati da [OpenRazer](https://openrazer.github.io).
 Mostra nome e batteria del mouse, e permette di leggere e cambiare DPI e polling rate (125, 500, 1000 Hz).
 
-Provata solo con Razer Viper V3 HyperSpeed (1532:00B8), OpenRazer 3.12.4, CachyOS e KDE Plasma su Wayland.
+Provata solo con Razer Viper V3 HyperSpeed (1532:00B8), OpenRazer 3.12.4, CachyOS e Hyprland (Wayland).
 Altri mouse OpenRazer dovrebbero comparire, ma non sono stati provati.
 
 Progetto indipendente, non affiliato a Razer Inc. né approvato da essa.
@@ -26,16 +26,23 @@ Progetto indipendente, non affiliato a Razer Inc. né approvato da essa.
    ```sh
    git clone https://github.com/xri07/mouse-control-center.git
    cd mouse-control-center
-   cargo install --path . --locked
+   ./install.sh
    ```
 
-   L'eseguibile finisce in `~/.cargo/bin`, che deve essere nel `PATH` (in fish: `fish_add_path ~/.cargo/bin`).
+   Installa app, voce di menu e icona in `~/.local`. `~/.local/bin` deve essere nel `PATH`
+   (in fish: `fish_add_path ~/.local/bin`).
+
+   Per disinstallare:
+
+   ```sh
+   rm ~/.local/bin/mouse-control-center \
+      ~/.local/share/applications/mouse-control-center.desktop \
+      ~/.local/share/icons/hicolor/scalable/apps/mouse-control-center.svg
+   ```
 
 ## Uso
 
-```sh
-mouse-control-center
-```
+Apri **Mouse Control Center** dal launcher, oppure esegui `mouse-control-center`.
 
 - **DPI**: scrivi il valore e premi Invio o "Applica". Finché scrivi, al mouse non arriva nulla.
 - **Polling rate**: clicca il valore che vuoi.

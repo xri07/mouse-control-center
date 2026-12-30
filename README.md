@@ -7,7 +7,7 @@ It shows the mouse name and battery level, and lets you read and change DPI and 
 
 The interface is currently in Italian only.
 
-Tested only with a Razer Viper V3 HyperSpeed (1532:00B8), OpenRazer 3.12.4, CachyOS and KDE Plasma on Wayland.
+Tested only with a Razer Viper V3 HyperSpeed (1532:00B8), OpenRazer 3.12.4, CachyOS and Hyprland (Wayland).
 Other OpenRazer mice should show up, but have not been tested.
 
 This is an independent project, not affiliated with or endorsed by Razer Inc.
@@ -28,16 +28,22 @@ This is an independent project, not affiliated with or endorsed by Razer Inc.
    ```sh
    git clone https://github.com/xri07/mouse-control-center.git
    cd mouse-control-center
-   cargo install --path . --locked
+   ./install.sh
    ```
 
-   The binary goes to `~/.cargo/bin`, which must be in your `PATH`.
+   This installs the app, its menu entry and its icon in `~/.local`. `~/.local/bin` must be in your `PATH`.
+
+   To uninstall:
+
+   ```sh
+   rm ~/.local/bin/mouse-control-center \
+      ~/.local/share/applications/mouse-control-center.desktop \
+      ~/.local/share/icons/hicolor/scalable/apps/mouse-control-center.svg
+   ```
 
 ## Usage
 
-```sh
-mouse-control-center
-```
+Open **Mouse Control Center** from your launcher, or run `mouse-control-center`.
 
 - **DPI**: type a value and press Enter or "Applica" (Apply). Nothing reaches the mouse while you type.
 - **Polling rate**: click the value you want.
